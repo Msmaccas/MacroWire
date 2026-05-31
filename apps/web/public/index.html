@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MacroWire Dashboard</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 2rem;
+        background: #f8f9fa;
+      }
+      h1 {
+        margin-top: 0;
+      }
+      #note {
+        margin-top: 1rem;
+        padding: 1rem;
+        background: #fff;
+        border-radius: 4px;
+        box-shadow: 0 0 4px rgba(0, 0, 0, 0.1);
+      }
+      button {
+        padding: 0.5rem 1rem;
+        font-size: 1rem;
+        border: none;
+        border-radius: 4px;
+        background: #007bff;
+        color: #fff;
+        cursor: pointer;
+      }
+      button:hover {
+        background: #0056b3;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>MacroWire Dashboard</h1>
+    <p>This dashboard provides a simple view into the MacroWire pipeline. Click the button below to run the analysis on the latest fixtures and see the resulting note.</p>
+    <button id="runBtn">Run Pipeline</button>
+    <div id="note">No data yet.</div>
+    <script>
+      async function fetchState() {
+        try {
+          const res = await fetch('/state');
+          if (!res.ok) {
+            document.getElementById('note').textContent = 'No data available.';
+            return;
+          }
+          const data = await res.json();
+          document.getElementById('note').textContent = data.note || 'No note yet.';
+        } catch (err) {
+          document.getElementById('note').textContent = 'Error fetching state.';
+        }
+      }
+      document.getElementById('runBtn').addEventListener('click', async () => {
+        try {
+          await fetch('/run');
+          await fetchState();
+        } catch (err) {
+          console.error(err);
+        }
+      });
+      // Load initial state on page load
+      fetchState();
+    </script>
+  </body>
+</html>

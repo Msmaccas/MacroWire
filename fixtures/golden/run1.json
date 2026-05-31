@@ -1,0 +1,47 @@
+{
+  "expectedEdges": [
+    {
+      "eventId": "CPI_SURPRISE",
+      "target": "Tech",
+      "expectedSign": -1,
+      "observedChange": -0.04,
+      "state": "STRONG"
+    },
+    {
+      "eventId": "CPI_SURPRISE",
+      "target": "Energy",
+      "expectedSign": 1,
+      "observedChange": 0.05,
+      "state": "STRONG"
+    },
+    {
+      "eventId": "LABOUR_SURPRISE",
+      "target": "Consumer Discretionary",
+      "expectedSign": 1,
+      "observedChange": 0.015,
+      "state": "WEAK"
+    },
+    {
+      "eventId": "LABOUR_SURPRISE",
+      "target": "Utilities",
+      "expectedSign": -1,
+      "observedChange": -0.01,
+      "state": "WEAK"
+    },
+    {
+      "eventId": "OIL_SHOCK",
+      "target": "Airlines",
+      "expectedSign": -1,
+      "observedChange": -0.06,
+      "state": "STRONG"
+    },
+    {
+      "eventId": "OIL_SHOCK",
+      "target": "Energy",
+      "expectedSign": 1,
+      "observedChange": 0.05,
+      "state": "STRONG"
+    }
+  ],
+  "note": "Strong transmissions: Tech reacted -0.04, Energy reacted 0.05, Airlines reacted -0.06, Energy reacted 0.05. Weak transmissions: Consumer Discretionary moved slightly (0.02), Utilities moved slightly (-0.01)."
+}

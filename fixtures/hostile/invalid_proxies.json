@@ -1,0 +1,7 @@
+{
+  "timestamp": "not-a-date",
+  "rates": "not-an-object",
+  "sectors": 5,
+  "fx": null,
+  "commodities": "string"
+}

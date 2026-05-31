@@ -1,0 +1,9 @@
+{
+  "unexpected": "This file intentionally contains an invalid structure to test the provider’s ability to downgrade confidence.",
+  "events": [
+    {
+      "type": 123,
+      "timestamp": "bad-date"
+    }
+  ]
+}

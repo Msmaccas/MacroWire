@@ -1,0 +1,37 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/core" },
+    { "path": "packages/data" },
+    { "path": "packages/providers" },
+    { "path": "packages/agents" },
+    { "path": "packages/workflows" },
+    { "path": "packages/reports" },
+    { "path": "packages/server" },
+    { "path": "packages/worker" },
+    { "path": "apps/web" }
+  ]
+  ,
+  "compilerOptions": {
+    "target": "ES2019",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "outDir": "dist",
+    "declaration": false,
+    "strict": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@macrowire/core": ["packages/core/src"],
+      "@macrowire/data": ["packages/data/src"],
+      "@macrowire/providers": ["packages/providers/src"],
+      "@macrowire/agents": ["packages/agents/src"],
+      "@macrowire/workflows": ["packages/workflows/src"],
+      "@macrowire/reports": ["packages/reports/src"],
+      "@macrowire/server": ["packages/server/src"],
+      "@macrowire/worker": ["packages/worker/src"]
+    }
+  }
+}

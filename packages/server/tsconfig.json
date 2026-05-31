@@ -1,0 +1,19 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "outDir": "dist",
+    "rootDir": "src",
+    "composite": true,
+    "tsBuildInfoFile": "dist/tsconfig.tsbuildinfo"
+    , "declaration": true
+    , "declarationDir": "dist"
+  },
+  "include": ["src"]
+  ,
+  "references": [
+    { "path": "../core" },
+    { "path": "../providers" },
+    { "path": "../workflows" },
+    { "path": "../reports" }
+  ]
+}

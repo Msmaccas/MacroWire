@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  macrowire:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      PORT: 3000
+      AUTO_RUN: "true"
+      WORKER_INTERVAL_MS: 60000

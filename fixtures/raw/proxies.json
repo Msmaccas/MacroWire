@@ -1,0 +1,24 @@
+{
+  "timestamp": "2023-01-10T16:00:00Z",
+  "rates": {
+    "10Y": 0.02
+  },
+  "fx": {
+    "USDJPY": -0.03
+  },
+  "sectors": {
+    "Tech": -0.04,
+    "Energy": 0.05,
+    "Consumer Discretionary": 0.015,
+    "Utilities": -0.01,
+    "Airlines": -0.06,
+    "Financials": -0.02,
+    "Gold": 0.03,
+    "Real Estate": -0.01,
+    "Defence": 0.02
+  },
+  "commodities": {
+    "Gold": 0.03,
+    "Oil": 0.05
+  }
+}
